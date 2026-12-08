@@ -23,7 +23,6 @@ Los resultados **59/59** y el barrido de **65.536 coordenadas** siguen perteneci
 
 La revisión del inventario encuentra diez capturas PNG versionadas y catorce capturas JPEG en el ZIP histórico. `evidencias-integrante-3/05-victoria.png` se incorporó en el commit `67e4fe2` del 20/10/2026 y muestra GANASTE con 10 puntos y récord 10: no es evidencia inequívoca de la prueba posterior con contador 100. Las capturas JPEG del ZIP tampoco documentan esa prueba posterior. Se debe incorporar la captura específica con su procedencia; V02 no cambia por ello a ejecución independiente de Codex.
 
-**Pendientes de entrega:** incorporar el informe técnico final elaborado por otro integrante en LaTeX (y su PDF para lectura), incorporar la evidencia específica de V02 y mantener V01 como pendiente hasta documentarla. El repositorio sigue parcialmente validado; no debe describirse como completamente validado.
 
 ## Resultado y alcance de la ejecución original
 

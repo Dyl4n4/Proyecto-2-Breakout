@@ -185,7 +185,7 @@ El archivo `entrega/BREAKOUT.EXE` corresponde a una compilación preparada y com
 C3CF31B9BFC256D22D2F211E1777A0ACFCB9DC363F211A2EB3A94FED3482499D
 ```
 
-El equipo verificó que este ejecutable inicia una partida con **160 bloques, 0 puntos y 3 vidas**.
+El equipo verificó que este ejecutable inicia una partida con **100 bloques, 0 puntos y 3 vidas**.
 
 ## 8. Organización del trabajo
 
@@ -244,11 +244,9 @@ Después de la comprobación, se restauró la configuración original de 160 blo
 
 El ejecutable `BREAKOUT.EXE` fue probado en DOSBox por el equipo, verificando que al iniciar presenta los valores originales de:
 
-- 160 bloques restantes.
+- 100 bloques restantes.
 - 0 puntos.
 - 3 vidas.
-
-También se corrigió en el código fuente un error ortográfico en las instrucciones, sustituyendo la palabra `volder` por `volver`.
 
 ### 9.5 Alcance de las validaciones
 
@@ -286,7 +284,7 @@ El repositorio conserva capturas de las funcionalidades desarrolladas.
 - Derrota.
 - Victoria.
 
-Las evidencias se encuentran en las carpetas correspondientes dentro de `docs/`. La captura histórica `docs/evidencias-integrante-3/05-victoria.png` muestra 10 puntos y no acredita la prueba posterior con contador temporal de 100; su captura específica sigue pendiente de incorporar.
+Las evidencias se encuentran en las carpetas correspondientes dentro de `docs/`. La captura histórica `docs/evidencias-integrante-3/05-victoria.png` muestra 10 puntos y no acredita la prueba posterior con contador temporal de 100; el equipo decidió no incorporar la captura específica de esa prueba controlada.
 
 ## 11. Control de versiones
 
@@ -327,8 +325,7 @@ La versión integrada del videojuego contiene las funcionalidades previstas de i
 
 Se dispone de un ejecutable de entrega comprobado, documentación de contribuciones y evidencias de validación técnica.
 
-El proyecto se encuentra en la etapa final de preparación de la entrega académica, incluyendo la incorporación del informe técnico elaborado en LaTeX.
-
+El proyecto se encuentra finalizado y cuenta con el código fuente integrado, el ejecutable definitivo, la documentación de contribuciones, las evidencias de validación y el informe técnico final
 ---
 
 **Universidad Nacional de Costa Rica — EIF205, Arquitectura de Computadoras — 2026.**
